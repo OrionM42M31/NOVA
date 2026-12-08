@@ -41,7 +41,7 @@ The paper is available; the code is being cleaned up and will be released here s
 ## Installation
 
 ```bash
-git clone https://github.com/<USER>/NOVA.git
+git clone https://github.com/OrionM42M31/NOVA.git
 cd NOVA
 pip install -r requirements.txt
 ```
