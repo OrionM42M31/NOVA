@@ -36,11 +36,6 @@ NOVA turns this into a **neuron-/channel-level audit**:
 
 The paper is available; the code is being cleaned up and will be released here shortly.
 
-- [x] Paper / technical appendix — [arXiv:2612.14176](https://arxiv.org/abs/2612.14176)
-- [ ] Training & evaluation code
-- [ ] Configs for CIFAR-10/100, WebVision, ILSVRC2012, Animal-10N, Clothing1M
-- [ ] Pretrained checkpoints (if any)
-
 ## Installation
 
 ```bash
