@@ -6,6 +6,8 @@ Official implementation of the AAAI-27 paper:
 > Ruiyi Su, Yuanzhuo Xu, Pengfei Sun, Liwei Jing, Kejiang Xiao, Steve Drew, Xiaoguang Niu
 > *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), 2027*
 
+📄 **Paper (extended version with technical appendix)**: [arXiv:2612.14176](https://arxiv.org/abs/2612.14176)
+
 ---
 
 ## Overview
@@ -27,13 +29,14 @@ NOVA turns this into a **neuron-/channel-level audit**:
 
 ## News
 
+- **2026-12**: Extended version (with full proofs and pseudocode) is on [arXiv:2612.14176](https://arxiv.org/abs/2612.14176).
 - **2026-12**: Accepted to AAAI-27 (Main Technical Track).
 
 ## Code release status
 
 The paper is available; the code is being cleaned up and will be released here shortly.
 
-- [x] Paper / technical appendix
+- [x] Paper / technical appendix — [arXiv:2612.14176](https://arxiv.org/abs/2612.14176)
 - [ ] Training & evaluation code
 - [ ] Configs for CIFAR-10/100, WebVision, ILSVRC2012, Animal-10N, Clothing1M
 - [ ] Pretrained checkpoints (if any)
@@ -59,7 +62,9 @@ pip install -r requirements.txt
   title     = {NOVA: Neural Observation for Informative--Redundant View Auditing in Learning with Noisy Labels},
   author    = {Su, Ruiyi and Xu, Yuanzhuo and Sun, Pengfei and Jing, Liwei and Xiao, Kejiang and Drew, Steve and Niu, Xiaoguang},
   booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2612.14176},
+  archivePrefix = {arXiv}
 }
 ```
 
